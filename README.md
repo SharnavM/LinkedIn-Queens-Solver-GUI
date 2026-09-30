@@ -44,7 +44,6 @@ pip install -r requirements.txt
 
 - Image named `queen.png` exists in the root directory of the project
 - Tested with:
-
   - `python==3.9.7`
   - `numpy==2.0.2`
   - `opencv-python==4.12.0.88`
@@ -64,19 +63,23 @@ pip install -r requirements.txt
 ## 🎮 Interacting with the GUI
 
 - The **Puzzle Grid** is on the left. On the right: Slider, Buttons, and Color Swatches.
-- Each grid cell is internally represented as a tuple **`(hex_color, marker)`**, where marker is one of:
 
+- Each grid cell is internally represented as a tuple **`(hex_color, marker)`**, where marker is one of:
+  
   - **`*`** → Empty cell
   - **`Q`** → Occupied cell
 
 - Clicking a cell selects/deselects it (highlighted with a border).
-- The **Slider** controls grid size:
 
+- The **Slider** controls grid size:
+  
   - **Generate** → Creates an empty grid of new size
   - **Clear** → Clears existing grid (resets colors to white and markers)
 
 - **Pick Image** → Opens file dialog to load puzzle from image
+
 - **Solve** → Attempts to solve the puzzle. Shows error popup if unsolvable.
+
 - **Color Swatches** → Click to select a color, then click on grid cell to apply it.
 
 ---
@@ -117,7 +120,7 @@ The solver works with a **clear screenshot / snip of an empty colored grid**.
 
 ## 🚀 To-Do / Future Work
 
-1. More robust grid detection (e.g., mobile camera inputs)
+1. ~~More robust grid detection (e.g., mobile camera inputs)~~
 2. Support for non-square grids
 3. Handle partially filled grids
 4. Refactor the codebase for maintainability
